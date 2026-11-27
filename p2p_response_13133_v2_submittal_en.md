@@ -1,17 +1,5 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 1fcf3b7f0441803325c1c7498ed7e993_aacbe8b3e0cf11f1913b525400393706
-    ReservedCode1: ZYOJ488Zq/bk3vMExl3tGKyKVaEvi758Jg/W7Yq6zZqSu/8VVB2Q7X1EN9xGYJm2DSCN4Hv9k8TdfsMnBtCkKp4+CsG8PIKT3KMLXsWPQJ3c6DXjzy57J6Ceyx+bJq7ZELtrWATywZWGDdr6YZleUejIoKqk2+cdL2QSWVVY1DpnAxy4W87sGod420U=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 1fcf3b7f0441803325c1c7498ed7e993_aacbe8b3e0cf11f1913b525400393706
-    ReservedCode2: ZYOJ488Zq/bk3vMExl3tGKyKVaEvi758Jg/W7Yq6zZqSu/8VVB2Q7X1EN9xGYJm2DSCN4Hv9k8TdfsMnBtCkKp4+CsG8PIKT3KMLXsWPQJ3c6DXjzy57J6Ceyx+bJq7ZELtrWATywZWGDdr6YZleUejIoKqk2+cdL2QSWVVY1DpnAxy4W87sGod420U=
----
 
-
-
-# #1724 Point-by-Point Response (proposal 13133 / Submittal)
+# Point-by-Point Response to Evaluator Comments (v2 · Submittal)
 
 > Version: submittal ｜ Date: 2026-11-15 ｜ Baseline: zero-dependency deliverable `prototype_publish_v4.1` (Release tag `v4.1`, 40,901,536 B / 211 files)
 > Writing principle: **answer only with files that actually exist in the deliverable, commands that can actually be re-run, and outputs that were actually produced** — no promises without a landing point.
@@ -318,5 +306,3 @@ python scripts/compliance_samples.py --emit
 | `start_all_green.txt` | 1,731 | 1 | Startup chain all green |
 | `init_check.txt` | 557 | 1, 9 | Initialisation self-check passed (integrity of 22 JSON files) |
 | `README.md` (record notes) | 7,268 | — | Usage notes for the verification records |
-*（内容由AI生成，仅供参考）*
-*（内容由AI生成，仅供参考）*
