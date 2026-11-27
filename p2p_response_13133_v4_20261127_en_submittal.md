@@ -1,6 +1,6 @@
-# ClawHunt #1724 · Point-by-Point Response to Evaluator Comments (v4 · Four-Part Format, 2026-11-27)
+# Point-by-Point Response to Evaluator Comments (v4 · Four-Part Format, 2026-11-27)
 
-> Problem: #1724 Regional Specialty Industry AI Empowerment Phase 1
+> Problem: Phase 1 delivery project (per customer brief)
 > Response target: customer original requirements (The brief / 5 Delivery Format items / 11 Acceptance criteria) + 6 platform instant-assessment scoring points
 > Delivery baseline: zero-dependency **GitHub Release v4.1** — `Task1724_prototype_publish_v4.1.zip`, 40,907,646 B, 211 files, SHA256 `328fb231f005974f2449665f1731053f21c21080f5d3ce1968a8ad7ddf3b41f9`
 > Format: **each item strictly four parts** — (1) Customer original requirement → (2) Our implementation path → (3) Re-runnable command → (4) Evidence file location
@@ -13,7 +13,7 @@
 
 | Part | Meaning | Acceptance standard |
 |---|---|---|
-| (1) Customer original requirement | Verbatim quote from the customer brief (English original), not paraphrased | Consistent with `clawhunt_1724_client_requirements.md` |
+| (1) Customer original requirement | Verbatim quote from the customer brief (English original), not paraphrased | Consistent with `client_requirements.md` |
 | (2) Our implementation path | Which module/function/data file implements it, by what mechanism, including boundaries and counter-example handling | Points to a real file inside the package, not a descriptive promise |
 | (3) Re-runnable command | One command that can be copied and executed directly (with expected output) | Command target exists in the package; exit code is decidable |
 | (4) Evidence file location | File recording the measured output for this item (command / input / expected / actual / conclusion) | File exists in the package; content can be checked line by line |
