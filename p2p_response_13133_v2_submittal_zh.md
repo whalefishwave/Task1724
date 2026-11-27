@@ -1,19 +1,7 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 1fcf3b7f0441803325c1c7498ed7e993_a9e90a9de0cf11f189bc525400248c00
-    ReservedCode1: NzKFIo1mwiH0vEkTi5gOqrUUK0XfuYQQzykhdUYhovm+XYLcovF0B0il2eKde5ToHbdo18+ocIhkNQUrMZ7eWU0IxjKyeMbdrQN2DY8ENCWiCdsnNFdLc8OhMYmcTYSpVrhTlJBc/X2qA60EpwWjZ4th+S3u5uRacnWYHScvICTbAH06uIJppRHXBVU=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 1fcf3b7f0441803325c1c7498ed7e993_a9e90a9de0cf11f189bc525400248c00
-    ReservedCode2: NzKFIo1mwiH0vEkTi5gOqrUUK0XfuYQQzykhdUYhovm+XYLcovF0B0il2eKde5ToHbdo18+ocIhkNQUrMZ7eWU0IxjKyeMbdrQN2DY8ENCWiCdsnNFdLc8OhMYmcTYSpVrhTlJBc/X2qA60EpwWjZ4th+S3u5uRacnWYHScvICTbAH06uIJppRHXBVU=
----
 
 
 
-
-
-# #1724 点对点应答（proposal 13133 / 提交版）
+# 评标点对点应答（v2 · 提交版）
 
 > 版本：提交版 ｜ 生成日期：2026-11-15 ｜ 应答基线：零依赖版交付件 `prototype_publish_v4.1`（Release tag `v4.1`，40,901,536 B / 211 文件）
 > 本文档撰写原则：**只用交付件里真实存在的文件、真实可复跑的命令、真实跑出的输出应答**，不写没有落点的承诺。
@@ -320,5 +308,3 @@ python scripts/compliance_samples.py --emit
 | `start_all_green.txt` | 1,731 | 1 | 启动链路全绿 |
 | `init_check.txt` | 557 | 1、9 | 初始化自检通过（22 个 JSON 完整性） |
 | `README.md`（记录说明） | 7,268 | — | 验证记录使用说明 |
-*（内容由AI生成，仅供参考）*
-*（内容由AI生成，仅供参考）*
